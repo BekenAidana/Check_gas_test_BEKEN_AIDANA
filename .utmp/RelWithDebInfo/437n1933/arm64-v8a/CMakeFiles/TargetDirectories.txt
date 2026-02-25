@@ -1,0 +1,5 @@
+/Users/aidanabeken/Documents/unity/Check_gas_test_BEKEN_AIDANA/.utmp/RelWithDebInfo/437n1933/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/aidanabeken/Documents/unity/Check_gas_test_BEKEN_AIDANA/.utmp/RelWithDebInfo/437n1933/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/aidanabeken/Documents/unity/Check_gas_test_BEKEN_AIDANA/.utmp/RelWithDebInfo/437n1933/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/Users/aidanabeken/Documents/unity/Check_gas_test_BEKEN_AIDANA/.utmp/RelWithDebInfo/437n1933/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/Users/aidanabeken/Documents/unity/Check_gas_test_BEKEN_AIDANA/.utmp/RelWithDebInfo/437n1933/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

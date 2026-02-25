@@ -1,0 +1,10 @@
+# ninja log v5
+1	947	1771965482268435813	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	e42bd7f1dee63eee
+1	977	1771965482302423594	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	f892d41c69a07a5b
+1	979	1771965482301840415	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	439ee21db27ad04b
+0	993	1771965482318629510	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	6ae5bb3d69a86d26
+0	1027	1771965482352934839	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	c7f8d16bfde2da84
+1	1091	1771965482417673334	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	4e6eea1c74364064
+1	1227	1771965482553660542	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	e5369af83c414262
+0	1313	1771965482639520846	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e1928469e370de60
+1313	1449	1771965482776834643	/Users/aidanabeken/Documents/unity/Check_gas_test_BEKEN_AIDANA/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/437n1933/obj/arm64-v8a/libgame.so	e1a0419256bfdf14
